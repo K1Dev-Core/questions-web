@@ -1,14 +1,14 @@
-const quizQuestions = [
+const questions3 = [
     {
         id: 201,
         question: "หากต้องการส่งพารามิเตอร์ id และ type ผ่าน URL ตามรูปแบบที่ถูกต้องในแหล่งข้อมูล ข้อใดเขียนได้ถูกต้อง?",
         options: [
-            { key: "ก", text: "https://example.com/products/id=23/type=cloth" },
-            { key: "ข", text: "https://example.com/products?id=23&type=cloth" },
-            { key: "ค", text: "https://example.com/products#id:23;type:cloth" },
-            { key: "ง", text: "https://example.com/products/get?id=23+type=cloth" }
+            "https://example.com/products/id=23/type=cloth",
+            "https://example.com/products?id=23&type=cloth",
+            "https://example.com/products#id:23;type:cloth",
+            "https://example.com/products/get?id=23+type=cloth"
         ],
-        correctAnswer: "ข"
+        correct: 1
     },
     {
         id: 202,
